@@ -89,10 +89,10 @@
       <li><strong>Levels and server currency:</strong> your XP, level, activity counters, balance, daily streak and items on that server. Numbers only, never what you write. Deleted 30 days after you leave the server. If the server chose to delete at once, an empty record stays for those 30 days so that rewards are not paid twice.</li>
       <li><strong>Counting and Bingo games:</strong> in Counting, how many right and wrong numbers you sent and the milestones you won, until 30 days after the Bot sees you leave; in Bingo, your number of tries, your best guess and whether you won, until 30 days after the game.</li>
       <li><strong>Social notifications:</strong> the ID of the staff member who added a source, until the source is removed or they leave. Nothing about the people who read them.</li>
-      <li><strong>Birthday (optional):</strong> day, month and time zone, never the year. Until you remove it or leave the server.</li>
-      <li><strong>Reminders:</strong> the text you asked to be reminded of. Until it is delivered or cancelled.</li>
-      <li><strong>Suggestions:</strong> your suggestion and its author. Until it is handled, then for the time chosen by the server (180 days by default); your notification choice for 365 days.</li>
-      <li><strong>Giveaways:</strong> who takes part and who won. Entries are deleted 90 days after the end.</li>
+      <li><strong>Birthday (optional):</strong> day, month and time zone, never the year. Nobody can see it unless you choose to make it public: it then appears in your profile and in the server's birthday list. Until you remove it or leave the server.</li>
+      <li><strong>Reminders:</strong> the text you asked to be reminded of and your language. Until it is delivered or cancelled.</li>
+      <li><strong>Suggestions:</strong> your suggestion, its author and whether it was rewarded. Until it is handled, then for the time chosen by the server (180 days by default); your notification choice for 365 days.</li>
+      <li><strong>Giveaways:</strong> who created or hosts it, who takes part, who was drawn and who won. Deleted 90 days after the end. If you ask for deletion earlier, your name is removed from the draw at once; the note that a prize was already paid stays until those 90 days, so that it is not paid twice.</li>
       <li><strong>Arrival checks and captcha:</strong> that you joined and whether you passed. The captcha answer is stored only in scrambled form and deleted when the check ends; arrival marks after 30 days.</li>
       <li><strong>Temporary roles and voice channels:</strong> who holds or owns them, until they end.</li>
       <li><strong>Staff security codes (only for staff with a protected role):</strong> the encrypted key of your authenticator app and scrambled recovery codes. Until you remove them, an administrator resets them, or 30 days after you lose the role.</li>
@@ -105,6 +105,7 @@
     <ul>
       <li>If a server turns on message logs, the Bot keeps recent messages in temporary memory (never on disk, 5,000 at most, erased at every restart) so that a deleted or edited message can be shown in that server's log channel.</li>
       <li>If a server turns on starboards or ticket transcripts, a copy of the public message or of the ticket conversation is posted in a channel of that same server.</li>
+      <li>What a member types in a form of the Bot, such as a message to post, is kept in temporary memory for 15 minutes at most (never on disk), so that it is not lost if something has to be corrected.</li>
     </ul>
     <p>What the Bot posts in a server stays there under the control of that server's staff.</p>
 
