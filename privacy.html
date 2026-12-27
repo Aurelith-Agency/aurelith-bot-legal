@@ -96,6 +96,7 @@
       <li><strong>Arrival checks and captcha:</strong> that you joined and whether you passed. The captcha answer is stored only in scrambled form and deleted when the check ends; arrival marks after 30 days.</li>
       <li><strong>Drawn pictures</strong> (welcome cards, <code>/rank</code>, <code>/duo</code>): your public name and picture are read to draw them. We keep neither them nor the result, which is only sent to Discord.</li>
       <li><strong>Server backups:</strong> when an administrator saves the roles and channels of a server, the backup holds the IDs of members who have their own permissions on a channel and, only if the administrator asks for it, the IDs of members with the IDs of their roles; also who made the backup and who started the last restore. No names and no messages. 180 days at most, even if you leave the server in the meantime; sooner if you ask for deletion, if an administrator deletes the backup or if the Bot is removed.</li>
+      <li><strong>Linked channels:</strong> when two servers link a channel, the ID of who wrote each copied message with the IDs of the message, channel and server, so that editing or deleting your message does the same to its copy. 7 days, 2,000 messages per link at most, never what you write. Also who made or asked for a link code (24 hours), wrong codes (10 minutes), and the IDs of members whom a server has blocked from its linked channel: until its staff unblock them or the Bot is removed, even if you leave or ask for deletion.</li>
       <li><strong>Temporary roles and voice channels:</strong> who holds or owns them, until they end.</li>
       <li><strong>Staff security codes (only for staff with a protected role):</strong> the encrypted key of your authenticator app and scrambled recovery codes. Until you remove them, an administrator resets them, or 30 days after you lose the role.</li>
       <li><strong>Activity log:</strong> which staff member changed a setting or used a staff tool. 180 days.</li>
@@ -107,6 +108,8 @@
     <ul>
       <li>If a server turns on message logs, the Bot keeps recent messages in temporary memory (never on disk, 5,000 at most, erased at every restart) so that a deleted or edited message can be shown in that server's log channel.</li>
       <li>If a server turns on starboards or ticket transcripts, a copy of the public message or of the ticket conversation is posted in a channel of that same server.</li>
+      <li>If two servers link a channel, what you write in it is copied at once to the linked channel of the other server, with your name and picture. A notice in the channel says so. If you delete your message within 7 days while the link is active, its copy is deleted too; after that, the copy stays in the other server under the control of its staff.</li>
+      <li>If staff copy or move messages with the Bot's tools, the copies are posted in that same server with the author's name and picture.</li>
       <li>What a member types in a form of the Bot, such as a message to post, is kept in temporary memory for 15 minutes at most (never on disk), so that it is not lost if something has to be corrected.</li>
     </ul>
     <p>What the Bot posts in a server stays there under the control of that server's staff.</p>
@@ -123,7 +126,7 @@
     </ul>
 
     <h2>6. Who can see it</h2>
-    <p>The staff of a server can see the data of that server that concerns their role, for example sanctions, reports or levels, but never the data of another server. The data is processed only by the services the Bot needs to work: Discord, Roblox (for linked accounts) and our hosting provider. Discord and Roblox are based in the United States, so data may be processed outside your country. It may be shared if the law requires it.</p>
+    <p>The staff of a server can see the data of that server that concerns their role, for example sanctions, reports or levels, but never the data of another server, except the messages of a linked channel (see section 3). The data is processed only by the services the Bot needs to work: Discord, Roblox (for linked accounts) and our hosting provider. Discord and Roblox are based in the United States, so data may be processed outside your country. It may be shared if the law requires it.</p>
 
     <h2>7. Your rights</h2>
     <p>Depending on where you live (for example under the GDPR in the European Union), you can ask to access, correct or delete your data, restrict or object to its processing, or receive a copy of it. You can unlink your Roblox account, remove your birthday and cancel your reminders yourself at any time. The administrators of a server can also erase a member's data for that server. For anything else, contact us (see below); we answer within 30 days. In France, you can also file a complaint with the CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener">www.cnil.fr</a>).</p>
